@@ -513,6 +513,10 @@ export function Home() {
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">Auditoria de repasses:</strong> conferência automática de gateways de pagamento e marketplaces para detectar taxas e repasses divergentes.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
                     <span><strong className="text-slate-900">Alertas inteligentes:</strong> identifique desvios de caixa, margem e metas antes que virem prejuízo.</span>
                   </li>
                   <li className="flex items-start gap-2">

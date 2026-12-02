@@ -16,11 +16,12 @@ import {
   SlidersHorizontal,
   Megaphone,
   TrendingUp,
-  Info
+  Info,
+  ShieldCheck
 } from "lucide-react";
 import { trackCtaClick } from "../lib/analytics";
 
-type CockpitTab = "canais" | "skus" | "r100" | "caixa";
+type CockpitTab = "canais" | "skus" | "r100" | "caixa" | "auditoria";
 type ChannelSimKey = "consolidado" | "site_proprio" | "mercado_livre" | "shopee";
 
 // 30 dias de barras empilhadas para o gráfico "Vendas por dia x meta" (em milhares R$, escala máx 80k)
@@ -103,7 +104,7 @@ export function FinancialCockpit() {
     {
       id: "r100",
       badge: "Visão 03",
-      label: "Margem & Custos por Canal",
+      label: "Margem & Custos",
       question: "De todo o faturamento de cada canal, quanto o CMV, impostos, taxas e mídia consomem e quanto vira lucro?",
       icon: PieChart
     },
@@ -113,6 +114,13 @@ export function FinancialCockpit() {
       label: "Previsão de Caixa 90d",
       question: "Como pagar fornecedores e crescer sem depender de antecipação de recebíveis?",
       icon: CalendarClock
+    },
+    {
+      id: "auditoria",
+      badge: "Visão 05",
+      label: "Auditoria de Repasses",
+      question: "O valor que caiu no banco bate centavo por centavo com o que você vendeu nos gateways e marketplaces?",
+      icon: ShieldCheck
     }
   ];
 
@@ -244,14 +252,14 @@ export function FinancialCockpit() {
           <span className="text-[#F5B85D]">o lucro real da sua empresa</span>
         </h2>
         <p className="text-xs sm:text-sm text-slate-300 font-normal leading-relaxed max-w-2xl mx-auto">
-          Exemplos ilustrativos das 4 leituras essenciais de inteligência financeira que implantamos na sua operação para você decidir com segurança:
+          Exemplos ilustrativos das 5 leituras essenciais de inteligência financeira que implantamos na sua operação para você decidir com segurança:
         </p>
       </div>
 
       {/* =========================================================================
-          SELETOR INTERATIVO NO TOPO (4 TELAS DE DECISÃO — FORMATO COMPACTO)
+          SELETOR INTERATIVO NO TOPO (5 TELAS DE DECISÃO — FORMATO COMPACTO)
       ========================================================================= */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 mb-3.5 max-w-6xl mx-auto">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 mb-3.5 max-w-6xl mx-auto">
         {tabs.map((tab) => {
           const Icon = tab.icon;
           const isActive = activeTab === tab.id;
@@ -1376,6 +1384,147 @@ export function FinancialCockpit() {
                   <p className="text-[11px] sm:text-xs text-slate-200 leading-snug">
                     <strong className="text-[#F5B85D] uppercase tracking-wider mr-1.5">Decisão prática:</strong>
                     Com o fluxo projetado para 90 dias, renegociamos o prazo dos fornecedores Curva A de 28 para 42 dias e estancamos <strong>R$ 22.400/mês que eram perdidos com taxas de antecipação de recebíveis</strong>.
+                  </p>
+                </div>
+              </motion.div>
+            )}
+
+            {/* ===================================================================
+                TELA 5: AUDITORIA DE REPASSES (GATEWAYS & MARKETPLACES)
+            =================================================================== */}
+            {activeTab === "auditoria" && (
+              <motion.div
+                key="screen-auditoria"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.25 }}
+                className="space-y-3.5"
+              >
+                {/* KPIs de Auditoria de Repasses */}
+                <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+                  <div className="p-3.5 rounded-xl bg-[#071A1E] border border-white/10">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-0.5">
+                      Total Auditado (Mês)
+                    </span>
+                    <span className="text-lg sm:text-xl font-extrabold font-mono text-white block">
+                      R$ 1.648.420
+                    </span>
+                    <span className="text-[10px] text-slate-400">8.497 pedidos conferidos</span>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-[#071A1E] border border-white/10">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block mb-0.5">
+                      Repassado em Conta
+                    </span>
+                    <span className="text-lg sm:text-xl font-extrabold font-mono text-white block">
+                      R$ 1.619.840
+                    </span>
+                    <span className="text-[10px] text-slate-400">98,3% conciliado automaticamente</span>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/35">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-rose-300 block mb-0.5">
+                      Divergências Encontradas
+                    </span>
+                    <span className="text-lg sm:text-xl font-extrabold font-mono text-rose-400 block">
+                      - R$ 28.580
+                    </span>
+                    <span className="text-[10px] text-rose-300/90">37 pedidos com cobrança indevida</span>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/35">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-300 block mb-0.5">
+                      Recuperável / Contestável
+                    </span>
+                    <span className="text-lg sm:text-xl font-extrabold font-mono text-emerald-400 block">
+                      + R$ 21.940
+                    </span>
+                    <span className="text-[10px] text-emerald-300">Relatório pronto p/ contestação</span>
+                  </div>
+                </div>
+
+                {/* Tabela de Conferência Automática: Gateways & Marketplaces */}
+                <div className="rounded-xl bg-[#071A1E] border border-white/10 overflow-hidden">
+                  <div className="px-4 py-2.5 bg-white/5 border-b border-white/10 flex items-center justify-between gap-2">
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-white flex items-center gap-2">
+                      <ShieldCheck className="w-3.5 h-3.5 text-[#E8A33D]" />
+                      Auditoria Automática: Gateways de Pagamento &amp; Marketplaces
+                    </span>
+                    <span className="text-[10px] text-slate-400 font-mono hidden sm:inline">
+                      Pedido vendido × Taxa contratada × Valor creditado no banco
+                    </span>
+                  </div>
+
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left border-collapse text-xs">
+                      <thead>
+                        <tr className="border-b border-white/10 text-[9px] font-mono uppercase tracking-wider text-slate-400 bg-white/[0.02]">
+                          <th className="py-2 px-4">Canal / Gateway</th>
+                          <th className="py-2 px-3 text-right">Repasse Esperado</th>
+                          <th className="py-2 px-3 text-right">Caiu no Banco</th>
+                          <th className="py-2 px-3 text-right">Divergência</th>
+                          <th className="py-2 px-4">Diagnóstico Automático</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-white/10 font-mono text-[11px]">
+                        <tr className="hover:bg-white/[0.02]">
+                          <td className="py-2.5 px-4 font-sans font-bold text-white whitespace-nowrap">
+                            Mercado Livre
+                          </td>
+                          <td className="py-2.5 px-3 text-right text-slate-300 whitespace-nowrap">R$ 382.650</td>
+                          <td className="py-2.5 px-3 text-right text-white font-bold whitespace-nowrap">R$ 371.420</td>
+                          <td className="py-2.5 px-3 text-right text-rose-400 font-bold whitespace-nowrap">- R$ 11.230</td>
+                          <td className="py-2.5 px-4 font-sans text-rose-300 text-[11px]">
+                            Frete cobrado em duplicidade e devolução sem reembolso (14 pedidos)
+                          </td>
+                        </tr>
+                        <tr className="hover:bg-white/[0.02]">
+                          <td className="py-2.5 px-4 font-sans font-bold text-white whitespace-nowrap">
+                            Gateway Cartão (Site)
+                          </td>
+                          <td className="py-2.5 px-3 text-right text-slate-300 whitespace-nowrap">R$ 742.180</td>
+                          <td className="py-2.5 px-3 text-right text-white font-bold whitespace-nowrap">R$ 732.760</td>
+                          <td className="py-2.5 px-3 text-right text-amber-300 font-bold whitespace-nowrap">- R$ 9.420</td>
+                          <td className="py-2.5 px-4 font-sans text-amber-200 text-[11px]">
+                            Taxa MDR acima do acordado em parcelamentos 6x–12x e antecipação
+                          </td>
+                        </tr>
+                        <tr className="hover:bg-white/[0.02]">
+                          <td className="py-2.5 px-4 font-sans font-bold text-white whitespace-nowrap">
+                            Shopee
+                          </td>
+                          <td className="py-2.5 px-3 text-right text-slate-300 whitespace-nowrap">R$ 196.840</td>
+                          <td className="py-2.5 px-3 text-right text-white font-bold whitespace-nowrap">R$ 188.910</td>
+                          <td className="py-2.5 px-3 text-right text-rose-400 font-bold whitespace-nowrap">- R$ 7.930</td>
+                          <td className="py-2.5 px-4 font-sans text-rose-300 text-[11px]">
+                            Comissão acima da faixa contratada + subsídio de cupom divergente
+                          </td>
+                        </tr>
+                        <tr className="hover:bg-white/[0.02]">
+                          <td className="py-2.5 px-4 font-sans font-bold text-white whitespace-nowrap">
+                            Pix / Boleto Direto
+                          </td>
+                          <td className="py-2.5 px-3 text-right text-slate-300 whitespace-nowrap">R$ 326.750</td>
+                          <td className="py-2.5 px-3 text-right text-white font-bold whitespace-nowrap">R$ 326.750</td>
+                          <td className="py-2.5 px-3 text-right text-emerald-400 font-bold whitespace-nowrap">R$ 0,00 ✓</td>
+                          <td className="py-2.5 px-4 font-sans text-emerald-300 text-[11px]">
+                            100% conciliado com o extrato bancário sem divergências
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+
+                {/* Box Didático: Decisão do CFO */}
+                <div className="p-3 sm:p-3.5 rounded-xl bg-gradient-to-r from-[#0E4A55]/60 to-[#071A1E] border border-[#E8A33D]/40 flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-lg bg-[#E8A33D] text-[#071A1E] flex items-center justify-center shrink-0 font-bold">
+                    <Sparkles className="w-4 h-4" />
+                  </div>
+                  <p className="text-[11px] sm:text-xs text-slate-200 leading-snug">
+                    <strong className="text-[#F5B85D] uppercase tracking-wider mr-1.5">Leitura Estratégica:</strong>
+                    Empresas que vendem por gateways e marketplaces costumam perder de <strong>1,5% a 3% do faturamento</strong> em taxas fora do contrato, fretes duplicados e repasses retidos. O <strong>Mont OS</strong> audita pedido por pedido automaticamente e sinaliza exatamente o que contestar.
                   </p>
                 </div>
               </motion.div>
