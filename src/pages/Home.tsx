@@ -68,8 +68,8 @@ export function Home() {
     { name: "Valentt", src: "/clientes/logo-valentt-white.png", className: "h-6 sm:h-8" },
     { name: "Multlens", src: "/clientes/logo-multlens-white.png", className: "h-11 sm:h-13" },
     { name: "Paredão Tintas", src: "/clientes/logo-paredao-white.png", className: "h-8 sm:h-10" },
-    { name: "Evolução Informática", src: "/clientes/logo-evolucao-white.png", className: "h-7 sm:h-9" },
-    { name: "Inove Gôndolas", src: "/clientes/logo-inove-white.png", className: "h-9 sm:h-11" },
+    { name: "Evolução Informática", src: "/clientes/logo-evolucao-white.png?v=2", className: "h-7 sm:h-9" },
+    { name: "Inove Gôndolas", src: "/clientes/logo-inove-white.png?v=2", className: "h-9 sm:h-11" },
     { name: "Vantagro", src: "/clientes/logo-vantagro-white.png", className: "h-11 sm:h-14" },
     { name: "Favorita Calçados", src: "/clientes/logo-favorita-white.png", className: "h-8 sm:h-10" },
     { name: "M", src: "/clientes/logo-m-white.png", className: "h-9 sm:h-11" }

@@ -28,7 +28,7 @@ export function Navbar() {
           {/* Logo Oficial Mont Finance */}
           <a href="#topo" className="flex items-center group">
             <img
-              src="/brand/mont-finance-logo-menu.png"
+              src="/brand/mont-finance-logo-menu.png?v=2"
               alt="Mont Finance"
               className="h-7 sm:h-8 w-auto object-contain transition-transform group-hover:scale-[1.02]"
             />

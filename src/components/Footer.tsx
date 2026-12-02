@@ -12,7 +12,7 @@ export function Footer() {
           <div className="md:col-span-5">
             <a href="#topo" className="inline-block mb-5 group">
               <img 
-                src="/brand/mont-finance-logo-menu.png" 
+                src="/brand/mont-finance-logo-menu.png?v=2" 
                 alt="Mont Finance" 
                 className="h-8 w-auto object-contain transition-opacity group-hover:opacity-90" 
               />
