@@ -34,7 +34,7 @@ export function Diagnostic() {
             </h1>
             
             <p className="text-base text-zinc-300 font-light leading-relaxed mb-8">
-              O diagnóstico é uma conversa estratégica com um especialista da Mont Finance sobre a situação e os vazamentos de margem do seu e-commerce.
+              O diagnóstico é uma conversa estratégica com um especialista da Mont Finance sobre a situação, os dados e os vazamentos de margem da sua empresa.
             </p>
 
             <div className="space-y-4 mb-8 text-xs text-zinc-300">
@@ -48,7 +48,7 @@ export function Diagnostic() {
                 <div className="w-5 h-5 rounded-full bg-[#d4af37]/20 text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
                   <Check className="w-3.5 h-3.5" />
                 </div>
-                <span>Indicamos por onde começar com o CFO Pro e se faz sentido adicionar o CFO Full ou outra frente.</span>
+                <span>Indicamos por onde começar entre Mont OS, CFO Pro ou CFO Full conforme o momento da sua operação.</span>
               </div>
               <div className="flex items-start gap-3">
                 <div className="w-5 h-5 rounded-full bg-[#d4af37]/20 text-[#d4af37] flex items-center justify-center shrink-0 mt-0.5">
@@ -68,7 +68,7 @@ export function Diagnostic() {
                 <span>contato@montfinance.com.br</span>
               </div>
               <p className="text-[11px] text-zinc-500 pt-1">
-                *Para operações de e-commerce com faturamento anual acima de R$ 3 milhões. Nenhum resultado é garantido.
+                *Para empresas com faturamento anual acima de R$ 3 milhões. Nenhum resultado é garantido.
               </p>
             </div>
           </motion.div>

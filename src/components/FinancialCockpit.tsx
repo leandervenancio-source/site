@@ -237,14 +237,14 @@ export function FinancialCockpit() {
       <div className="text-center max-w-3xl mx-auto mb-5 sm:mb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-[10px] font-bold uppercase tracking-wider text-[#F5B85D] mb-2.5">
           <span className="w-1.5 h-1.5 rounded-full bg-[#E8A33D]"></span>
-          Visão Executiva para Tomada de Decisão
+          Mont OS · Visão Executiva para Tomada de Decisão
         </div>
         <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-2 leading-tight">
           Os indicadores que mostram onde está{" "}
-          <span className="text-[#F5B85D]">o lucro real do seu e-commerce</span>
+          <span className="text-[#F5B85D]">o lucro real da sua empresa</span>
         </h2>
         <p className="text-xs sm:text-sm text-slate-300 font-normal leading-relaxed max-w-2xl mx-auto">
-          Exemplos ilustrativos das 4 leituras essenciais de inteligência financeira que colocamos na sua mesa todo mês para decidir com segurança:
+          Exemplos ilustrativos das 4 leituras essenciais de inteligência financeira que implantamos na sua operação para você decidir com segurança:
         </p>
       </div>
 
@@ -305,7 +305,7 @@ export function FinancialCockpit() {
           </div>
 
           <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-slate-400 shrink-0 self-start sm:self-center">
-            Cenário Ilustrativo · E-commerce
+            Painel Ilustrativo · Mont OS
           </span>
         </div>
 

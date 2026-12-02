@@ -23,12 +23,12 @@ export function Home() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const tickerItems = [
-    "DRE POR CANAL E SKU",
-    "CMV REAL APURADO",
+    "MONT OS · SISTEMA OPERACIONAL COM IA",
+    "DRE POR CANAL E PRODUTO",
+    "CMV E MARGEM REAL APURADA",
     "PREVISÃO DE CAIXA 90 DIAS",
-    "ROAS × MARGEM LÍQUIDA",
-    "CONECTADO AO SEU ERP E MARKETPLACES",
-    "INTELIGÊNCIA FINANCEIRA PARA E-COMMERCES"
+    "IA FINANCEIRA NO WHATSAPP",
+    "INTELIGÊNCIA FINANCEIRA PARA EMPRESAS"
   ];
 
   const toggleFaq = (idx: number) => {
@@ -38,8 +38,8 @@ export function Home() {
   const economicCauses = [
     {
       symptom: "Fatura bem, mas o caixa não acompanha.",
-      cause: "Estoque parado e descasamento entre compras e recebimentos.",
-      gain: "Sobra de caixa real com NCG equilibrada e estoque no giro certo."
+      cause: "Estoque ou capital parado e descasamento entre pagamentos e recebimentos.",
+      gain: "Sobra de caixa real com ciclo financeiro equilibrado e capital no giro certo."
     },
     {
       symptom: "Antecipar recebível virou rotina para pagar contas.",
@@ -47,14 +47,14 @@ export function Home() {
       gain: "Fim da dependência de antecipação e retenção do lucro líquido."
     },
     {
-      symptom: "Volume alto em marketplaces e sobra quase nada.",
-      cause: "Comissões, frete, devoluções e mídia corroendo a margem por SKU.",
-      gain: "DRE por canal e SKU para cortar o que sangra e lucrar de verdade."
+      symptom: "Alto volume de vendas e sobra quase nada no fim do mês.",
+      cause: "Custos diretos, comissões, impostos e mídia corroendo a margem por canal ou produto.",
+      gain: "DRE por canal, unidade e produto para cortar o que sangra e lucrar de verdade."
     },
     {
       symptom: "Decisões tomadas na intuição ou pelo saldo do banco.",
-      cause: "Falta de DRE gerencial, orçamento anual e previsão de caixa.",
-      gain: "Rito mensal de decisão, leitura de variância e decisões embasadas em dados."
+      cause: "Dados espalhados em ERPs e planilhas, sem DRE gerencial nem previsão de caixa.",
+      gain: "Mont OS com IA + rito mensal de decisão embasado em dados vivos."
     },
     {
       symptom: "Crédito bancário caro, limite baixo ou recusa.",
@@ -85,43 +85,43 @@ export function Home() {
     consultoria: { text: string; status: CompStatus };
   }[] = [
     {
-      criteria: "Foco em E-commerce",
-      mont: "100% e-commerce: CMV, marketplaces, frete, ads e NCG",
-      contabilidade: { text: "Genérica (foco fiscal)", status: "no" },
-      bpo: { text: "Operacional genérico", status: "partial" },
-      consultoria: { text: "Modelos corporativos teóricos", status: "no" }
+      criteria: "Sistema com IA (Mont OS)",
+      mont: "Mont OS implantado: BI vivo + IA financeira 24/7 no seu WhatsApp",
+      contabilidade: { text: "Sem sistema de gestão", status: "no" },
+      bpo: { text: "Lança no ERP, sem IA", status: "partial" },
+      consultoria: { text: "Planilhas estáticas", status: "no" }
     },
     {
-      criteria: "BI & Dados Integrados",
-      mont: "Painel vivo conectado a ERP, canais, mídia e bancos",
+      criteria: "Dados Integrados em Tempo Real",
+      mont: "Conecta ERP, bancos, vendas, mídia e planilhas em um só lugar",
       contabilidade: { text: "Balancete mensal atrasado", status: "no" },
-      bpo: { text: "Lança no ERP, sem BI", status: "partial" },
-      consultoria: { text: "Planilhas estáticas", status: "partial" }
+      bpo: { text: "Controle restrito ao ERP", status: "partial" },
+      consultoria: { text: "Coleta manual pontual", status: "partial" }
     },
     {
-      criteria: "Lucro Real por Canal e SKU",
-      mont: "DRE gerencial detalhada por canal e produto",
+      criteria: "Lucro Real por Canal e Produto",
+      mont: "DRE gerencial detalhada com CMV, custos, impostos e margem real",
       contabilidade: { text: "DRE fiscal agregada", status: "partial" },
       bpo: { text: "Apenas fluxo de caixa", status: "no" },
       consultoria: { text: "Análise pontual e isolada", status: "partial" }
     },
     {
       criteria: "Previsão de Caixa (90d)",
-      mont: "Projeção ativa para zerar antecipação de recebíveis",
+      mont: "Projeção ativa para zerar antecipação de recebíveis e juros",
       contabilidade: { text: "Olha só o passado", status: "no" },
       bpo: { text: "Fluxo de curto prazo", status: "partial" },
       consultoria: { text: "Projeção pontual no projeto", status: "partial" }
     },
     {
       criteria: "Direção Estratégica Mensal",
-      mont: "Reunião de decisão com plano de ação acompanhado",
+      mont: "Reunião de decisão com plano de ação acompanhado (CFO Pro/Full)",
       contabilidade: { text: "Sem análise de negócio", status: "no" },
       bpo: { text: "Foco operacional", status: "no" },
       consultoria: { text: "Diagnóstico sem rotina contínua", status: "partial" }
     },
     {
       criteria: "Rotina Diária (Opcional)",
-      mont: "Inclusa no CFO Full quando não há equipe interna",
+      mont: "Inclusa no CFO Full quando não há equipe financeira interna",
       contabilidade: { text: "Não opera o financeiro", status: "no" },
       bpo: { text: "Executa rotina diária", status: "yes" },
       consultoria: { text: "Não executa rotina", status: "no" }
@@ -161,20 +161,20 @@ export function Home() {
 
   const faqs = [
     {
-      q: "O que é a Inteligência Financeira para E-commerces da Mont Finance?",
-      a: "É a nossa assessoria financeira especializada em e-commerces que transforma dados operacionais e financeiros em clareza real de margem, caixa, estoque e capital — apoiando suas decisões estratégicas no dia a dia, sem inflar a folha fixa da empresa."
+      q: "O que é o Mont OS?",
+      a: "O Mont OS é o nosso sistema operacional financeiro e de gestão com Inteligência Artificial, implantado sob medida na sua empresa. Ele conecta ERP, bancos, canais de venda, mídia e planilhas para entregar painéis vivos de BI e uma IA financeira 24/7 no seu WhatsApp — tornando sua operação muito mais inteligente. Ele pode ser contratado como porta de entrada e já está incluso no CFO Pro e no CFO Full."
+    },
+    {
+      q: "Qual a diferença entre Mont OS, CFO Pro e CFO Full?",
+      a: "O Mont OS é a implantação do sistema operacional com IA (BI vivo + IA no WhatsApp) para dar clareza e velocidade aos dados da empresa. O CFO Pro inclui o Mont OS somado à nossa assessoria financeira estratégica mensal (DRE real, previsão de caixa 90d, precificação, revisão tributária, apoio em captação e reunião executiva). Já o CFO Full inclui tudo do Mont OS e do CFO Pro somado à execução completa da rotina financeira diária pela nossa equipe."
     },
     {
       q: "A Mont Finance substitui a minha contabilidade?",
-      a: "Não. A contabilidade cuida das obrigações fiscais e legais. A Mont Finance trabalha ao lado dela, usando os números para apoiar decisões de finanças, estratégia e capital."
-    },
-    {
-      q: "Qual a diferença entre o CFO Pro e o CFO Full?",
-      a: "O CFO Pro entrega inteligência financeira, controladoria organizada, clareza de margem real por canal e produto, FP&A (orçamento, forecast, variância) e rito mensal de decisão para operações que já têm quem toque a rotina financeira. Já o CFO Full inclui tudo do CFO Pro somado à execução completa da rotina financeira do dia a dia pela nossa equipe — ideal para operações sem equipe financeira interna."
+      a: "Não. A contabilidade cuida das obrigações fiscais e legais. A Mont Finance trabalha ao lado dela, usando inteligência de dados e estratégia para apoiar decisões de finanças, margem, caixa e capital."
     },
     {
       q: "Preciso ter uma estrutura financeira pronta para começar?",
-      a: "Não. Parte do trabalho é organizar os dados. Quanto mais informação você tiver, mais rápido avançamos, mas o diagnóstico existe justamente para mostrar o ponto de partida."
+      a: "Não. Parte do trabalho é organizar e conectar os dados. Quanto mais informação você tiver, mais rápido avançamos, mas o diagnóstico existe justamente para mostrar o ponto de partida ideal entre Mont OS, CFO Pro ou CFO Full."
     },
     {
       q: "O diagnóstico garante algum resultado?",
@@ -206,13 +206,13 @@ export function Home() {
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E8A33D]/10 border border-[#E8A33D]/30 backdrop-blur-md mb-5">
                 <span className="w-2 h-2 rounded-full bg-[#E8A33D] animate-pulse"></span>
                 <span className="text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-[0.16em] text-[#F5B85D]">
-                  Inteligência Financeira para E-commerces
+                  Inteligência Financeira &amp; IA para Empresas
                 </span>
               </div>
 
               {/* Headline Forte Estilo Startup */}
               <h1 className="text-3xl sm:text-5xl lg:text-[46px] xl:text-[52px] font-black text-white tracking-tight leading-[1.08] mb-4 text-balance">
-                SEU E-COMMERCE FATURA. <br />
+                SUA EMPRESA FATURA. <br />
                 <span className="block mt-1.5 gradiente font-black">
                   QUANTO VIRA LUCRO REAL?
                 </span>
@@ -220,17 +220,17 @@ export function Home() {
 
               {/* Subheadline Direta */}
               <p className="text-sm sm:text-base lg:text-lg text-slate-300 font-normal leading-relaxed mb-6 max-w-xl">
-                Somos uma <strong className="text-white font-semibold">assessoria financeira especializada em e-commerces</strong>. Conectamos os dados da sua operação e sentamos com você todo mês para aumentar o lucro líquido e dar previsibilidade ao seu caixa.
+                Somos uma <strong className="text-white font-semibold">assessoria financeira e de inteligência de dados para empresas em crescimento</strong>. Implantamos o <strong className="text-[#F5B85D] font-semibold">Mont OS</strong> com IA e sentamos com você para aumentar o lucro líquido e dar previsibilidade ao seu caixa.
               </p>
 
               {/* Faixa de Prova em Monospace com Ponto Vivo */}
               <div className="flex flex-wrap items-center gap-2 text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300 mb-7">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_10px_#34d399]"></span>
-                <span className="text-[#F5B85D]">ASSESSORIA DEDICADA</span>
+                <span className="text-[#F5B85D]">MONT OS (IA)</span>
                 <span className="text-slate-600">·</span>
-                <span>OPERAÇÕES ACIMA DE R$ 3M/ANO</span>
+                <span>ASSESSORIA DEDICADA</span>
                 <span className="text-slate-600 hidden sm:inline">·</span>
-                <span className="hidden sm:inline">BI + REUNIÕES MENSAIS</span>
+                <span className="hidden sm:inline">EMPRESAS ACIMA DE R$ 3M/ANO</span>
               </div>
 
               {/* CTAs Estilo Startup */}
@@ -332,7 +332,7 @@ export function Home() {
               <span className="text-[#0E4A55]">costuma ter outra origem</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 font-normal leading-relaxed">
-              No e-commerce, faturar não é o mesmo que lucrar. Veja o que está por trás de cada sintoma e o que você ganha com a inteligência financeira da Mont Finance:
+              Em empresas em crescimento, faturar não é o mesmo que lucrar. Veja o que está por trás de cada sintoma e o que você ganha com a inteligência da Mont Finance:
             </p>
           </div>
 
@@ -456,7 +456,7 @@ export function Home() {
       </section>
 
       {/* =========================================================================
-          7. SOLUÇÕES MONT FINANCE (CFO Pro Principal + CFO Full Upsell) & CONTRATÁVEL À PARTE
+          7. SOLUÇÕES MONT FINANCE (Mont OS · CFO Pro · CFO Full)
       ========================================================================= */}
       <section id="niveis" className="py-12 sm:py-16 bg-[#F4F6F7] text-slate-900 border-b border-slate-200 relative overflow-hidden">
         {/* Glow de fundo */}
@@ -470,141 +470,190 @@ export function Home() {
               Nossas Soluções
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-3 text-balance">
-              Inteligência financeira sob medida,{" "}
-              <span className="text-[#0E4A55]">conforme a estrutura da sua empresa</span>
+              Inteligência financeira e IA sob medida,{" "}
+              <span className="text-[#0E4A55]">conforme o momento da sua empresa</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto">
-              Duas opções estruturadas conforme o momento da sua operação: inteligência financeira com controladoria ou a combinação completa com a execução da rotina financeira do dia a dia.
+              Comece implantando o <strong className="text-slate-800">Mont OS</strong> para tornar sua operação inteligente com IA, ou evolua para o <strong className="text-slate-800">CFO Pro</strong> e <strong className="text-slate-800">CFO Full</strong> — ambos já incluem o Mont OS completo.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 max-w-6xl mx-auto">
             
-            {/* Opção 01 — CFO Pro */}
-            <div id="cfo-pro" className="p-6 sm:p-8 rounded-3xl bg-[#0A272D] border-2 border-[#E8A33D] transition-all flex flex-col justify-between shadow-[0_24px_60px_-20px_rgba(7,26,30,0.55),0_0_35px_rgba(232,163,61,0.18)] relative">
+            {/* Opção 01 — Mont OS (Produto de Entrada) */}
+            <div id="mont-os" className="p-6 rounded-3xl bg-white border border-slate-200 hover:border-[#0E4A55]/50 flex flex-col justify-between transition-all duration-300 shadow-lg hover:shadow-xl">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#E8A33D] text-[#071A1E]">
-                    Opção 01
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0E4A55]/10 text-[#0E4A55]">
+                    Entrada · Sistema com IA
                   </span>
-                  <span className="text-xs font-semibold text-[#F5B85D]">
-                    Inteligência + Estratégia
+                  <span className="text-[11px] font-mono font-bold text-[#B27318]">
+                    Implantação
                   </span>
                 </div>
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-2">
-                  CFO Pro
+                <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight mb-2">
+                  Mont OS
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-300 font-medium leading-snug mb-5">
-                  Para quem já tem financeiro interno e quer transformar seus números em mais lucro e caixa livre.
+                <p className="text-xs sm:text-[13px] text-slate-600 font-medium leading-snug mb-5">
+                  Sistema operacional de gestão e finanças com IA implantado na sua empresa para torná-la orientada a dados.
                 </p>
 
-                <ul className="space-y-2.5 mb-5 text-xs sm:text-[13px] text-slate-200 leading-snug">
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">DRE real por canal e SKU:</strong> descubra onde você lucra e onde perde dinheiro (CMV, taxas, frete e ads).</span>
+                <ul className="space-y-2.5 mb-5 text-xs text-slate-700 leading-snug">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">Conexão das fontes de dados:</strong> integramos ERP, bancos, vendas, mídia e planilhas em uma só base.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Painel vivo de BI + IA no WhatsApp:</strong> consulte vendas, CMV, ROAS e caixa em tempo real por painel ou mensagem.</span>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">Painel vivo de BI:</strong> vendas, CMV, margens, metas e caixa atualizados em tempo real.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Previsão de caixa 90 dias:</strong> antecipe gargalos e estanque perdas com antecipação de recebíveis.</span>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">IA no seu WhatsApp 24/7:</strong> pergunte o que quiser sobre seus números por texto ou áudio.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Curva ABC e giro de estoque:</strong> transforme estoque parado em caixa vivo e blinde itens campeões.</span>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">Alertas inteligentes:</strong> identifique desvios de caixa, margem e metas antes que virem prejuízo.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Precificação e orçamento anual:</strong> saiba quanto investir em mídia e o preço mínimo para escalar.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Revisão tributária estratégica:</strong> análise do regime e do impacto fiscal na margem e na formação de preço por canal.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Apoio na captação de recursos:</strong> preparação dos números e suporte na negociação de crédito com bancos em melhores condições.</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
-                    <span><strong className="text-white">Reunião executiva mensal:</strong> plano de ação objetivo acompanhado lado a lado com especialista sênior.</span>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
+                    <span><strong className="text-slate-900">Empresa mais inteligente:</strong> substitua planilhas manuais por decisões rápidas e confiáveis.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="space-y-3.5 pt-4 border-t border-white/10">
-                <div className="px-3.5 py-2.5 rounded-xl bg-[#061518] border border-[#E8A33D]/30 text-[11px] font-mono text-[#F5B85D] font-bold">
-                  ✦ Clareza total sobre cada R$ 1 vendido · Sem inflar sua folha fixa
+              <div className="space-y-3 pt-4 border-t border-slate-100">
+                <div className="px-3 py-2 rounded-xl bg-[#0E4A55]/[0.07] border border-[#0E4A55]/20 text-[10px] font-mono text-[#0E4A55] font-bold">
+                  ✦ Implantação do sistema operacional com IA na sua empresa
+                </div>
+                <a 
+                  href="#diagnostico" 
+                  onClick={() => trackCtaClick("mont_os", "Implantar Mont OS")}
+                  className="w-full py-3.5 rounded-xl bg-[#0E4A55] hover:bg-[#071A1E] text-white text-xs font-extrabold uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all"
+                >
+                  <span>Quero implantar o Mont OS</span>
+                  <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
+
+            {/* Opção 02 — CFO Pro (DESTAQUE ESCURO + BORDA DOURADA) */}
+            <div id="cfo-pro" className="p-6 rounded-3xl bg-[#0A272D] border-2 border-[#E8A33D] transition-all flex flex-col justify-between shadow-[0_24px_60px_-20px_rgba(7,26,30,0.55),0_0_35px_rgba(232,163,61,0.18)] relative">
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#E8A33D] text-[#071A1E]">
+                    Mont OS Incluso
+                  </span>
+                  <span className="text-[11px] font-semibold text-[#F5B85D]">
+                    Inteligência + Estratégia
+                  </span>
+                </div>
+                <h3 className="text-2xl font-extrabold text-white tracking-tight mb-2">
+                  CFO Pro
+                </h3>
+                <p className="text-xs sm:text-[13px] text-slate-300 font-medium leading-snug mb-5">
+                  Para quem já tem financeiro interno e quer o <strong className="text-white">Mont OS</strong> + assessoria estratégica para aumentar lucro e caixa.
+                </p>
+
+                <ul className="space-y-2.5 mb-5 text-xs text-slate-200 leading-snug">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">Mont OS completo incluso:</strong> BI vivo + IA financeira 24/7 no seu WhatsApp.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">DRE real por canal e produto:</strong> clareza exata de onde você lucra e onde perde margem.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">Previsão de caixa 90 dias:</strong> antecipe gargalos e estanque perdas com antecipação e juros.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">Precificação, estoque e orçamento:</strong> metas claras e giro saudável do capital.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">Revisão tributária e captação:</strong> análise fiscal na margem e apoio na negociação bancária.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#F5B85D] shrink-0 mt-0.5" />
+                    <span><strong className="text-white">Reunião executiva mensal:</strong> plano de ação objetivo acompanhado por especialista sênior.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="space-y-3 pt-4 border-t border-white/10">
+                <div className="px-3 py-2 rounded-xl bg-[#061518] border border-[#E8A33D]/30 text-[10px] font-mono text-[#F5B85D] font-bold">
+                  ✦ Mont OS + Direção Financeira Sênior · Sem inflar sua folha fixa
                 </div>
                 <a 
                   href="#diagnostico" 
                   onClick={() => trackCtaClick("cfo_pro", "Agendar para CFO Pro")}
                   className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#E8A33D] to-[#F5B85D] hover:from-[#F5B85D] hover:to-[#E8A33D] text-[#071A1E] text-xs font-black uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all shadow-[0_4px_20px_rgba(232,163,61,0.35)] hover:scale-[1.02]"
                 >
-                  <span>Agendar diagnóstico para CFO Pro</span>
+                  <span>Agendar para CFO Pro</span>
                   <ArrowRight className="w-4 h-4 stroke-[3]" />
                 </a>
               </div>
             </div>
 
-            {/* Opção 02 — CFO Full */}
-            <div id="cfo-full" className="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200 hover:border-[#0E4A55]/40 flex flex-col justify-between transition-all duration-300 shadow-lg hover:shadow-xl group">
+            {/* Opção 03 — CFO Full */}
+            <div id="cfo-full" className="p-6 rounded-3xl bg-white border border-slate-200 hover:border-[#0E4A55]/50 flex flex-col justify-between transition-all duration-300 shadow-lg hover:shadow-xl">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-[#0E4A55]/10 text-[#0E4A55]">
-                    Opção 02
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0E4A55]/10 text-[#0E4A55]">
+                    Mont OS + CFO Pro
                   </span>
-                  <span className="text-xs font-semibold text-[#B27318]">
-                    Inteligência + Operação Diária
+                  <span className="text-[11px] font-semibold text-[#B27318]">
+                    + Operação Diária
                   </span>
                 </div>
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2">
+                <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight mb-2">
                   CFO Full
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-600 font-medium leading-snug mb-5">
-                  Para quem não tem equipe financeira interna e quer terceirizar 100% da rotina e da inteligência.
+                <p className="text-xs sm:text-[13px] text-slate-600 font-medium leading-snug mb-5">
+                  Para quem não tem equipe financeira interna e quer delegar 100% da rotina + <strong className="text-slate-900">Mont OS</strong> + estratégia.
                 </p>
 
-                <ul className="space-y-2.5 mb-5 text-xs sm:text-[13px] text-slate-700 leading-snug">
-                  <li className="flex items-start gap-2.5">
+                <ul className="space-y-2.5 mb-5 text-xs text-slate-700 leading-snug">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Tudo o que está no CFO Pro:</strong> BI + IA no WhatsApp, DRE por canal/SKU, caixa 90d, revisão tributária e apoio em captação de recursos.</span>
+                    <span><strong className="text-slate-900">Mont OS + CFO Pro inclusos:</strong> BI + IA no WhatsApp, DRE, caixa 90d, tributário e captação.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Contas a pagar e receber diárias:</strong> fornecedores, boletos e vencimentos em dia, sem multas nem atrasos.</span>
+                    <span><strong className="text-slate-900">Contas a pagar e receber diárias:</strong> fornecedores, boletos e vencimentos sempre em dia.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Conciliação bancária e gateways:</strong> conferência diária de bancos, Pix, cartões e adquirentes — zero furo.</span>
+                    <span><strong className="text-slate-900">Conciliação bancária e recebíveis:</strong> bancos, Pix, cartões e adquirentes sem furo no caixa.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Auditoria de repasses:</strong> conferência de taxas, fretes, estornos e devoluções no ML e Shopee.</span>
+                    <span><strong className="text-slate-900">Auditoria de taxas e repasses:</strong> conferência de tarifas bancárias, adquirentes e canais.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Fechamento mensal integrado:</strong> números prontos no início do mês e alinhados com sua contabilidade.</span>
+                    <span><strong className="text-slate-900">Fechamento mensal integrado:</strong> números prontos e alinhados direto com sua contabilidade.</span>
                   </li>
-                  <li className="flex items-start gap-2.5">
+                  <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#0E4A55] shrink-0 mt-0.5" />
-                    <span><strong className="text-slate-900">Operação rodando sem você:</strong> departamento financeiro completo para você focar 100% em vender.</span>
+                    <span><strong className="text-slate-900">Operação rodando sem você:</strong> departamento financeiro completo para focar em crescer.</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="space-y-3.5 pt-4 border-t border-slate-100">
-                <div className="px-3.5 py-2.5 rounded-xl bg-[#0E4A55]/[0.07] border border-[#0E4A55]/20 text-[11px] font-mono text-[#0E4A55] font-bold">
-                  ✦ Equipe financeira completa · Sem custo de CLT, treinamento ou turnover
+              <div className="space-y-3 pt-4 border-t border-slate-100">
+                <div className="px-3 py-2 rounded-xl bg-[#0E4A55]/[0.07] border border-[#0E4A55]/20 text-[10px] font-mono text-[#0E4A55] font-bold">
+                  ✦ Equipe completa + Mont OS · Sem custo de CLT ou turnover
                 </div>
                 <a 
                   href="#diagnostico" 
                   onClick={() => trackCtaClick("cfo_full", "Agendar para CFO Full")}
-                  className="w-full py-3.5 rounded-xl bg-[#0E4A55] hover:bg-[#071A1E] border border-[#0E4A55] text-white text-xs font-extrabold uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all"
+                  className="w-full py-3.5 rounded-xl bg-[#0E4A55] hover:bg-[#071A1E] text-white text-xs font-extrabold uppercase tracking-wider text-center flex items-center justify-center gap-2 transition-all"
                 >
-                  <span>Agendar diagnóstico para CFO Full</span>
+                  <span>Agendar para CFO Full</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -631,7 +680,7 @@ export function Home() {
               <span className="text-[#0E4A55]">não aumentam o seu lucro?</span>
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed max-w-2xl mx-auto">
-              Veja na prática o que separa a inteligência financeira especializada em e-commerce da Mont Finance dos modelos tradicionais do mercado.
+              Veja na prática o que separa a inteligência financeira com IA da Mont Finance dos modelos tradicionais do mercado.
             </p>
           </div>
 
@@ -641,7 +690,7 @@ export function Home() {
               <thead>
                 <tr className="border-b border-slate-200">
                   <th className="py-4 px-5 text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 bg-slate-50/80 w-[19%]">
-                    O que seu e-commerce precisa
+                    O que sua empresa precisa
                   </th>
                   <th className="py-4 px-5 bg-[#071A1E] border-t-4 border-t-[#E8A33D] border-x border-[#0E4A55] w-[27%]">
                     <div className="flex items-center gap-2.5">
@@ -844,7 +893,7 @@ export function Home() {
               </div>
 
               <p className="text-xs sm:text-sm text-slate-300 font-normal leading-relaxed mb-6">
-                Mais de 10 anos atuando diretamente ao lado de empresários na organização de números, recomposição de margens e estruturação de capital. Combina o rigor técnico da engenharia com a visão estratégica financeira para transformar a tomada de decisão no e-commerce.
+                Mais de 10 anos atuando diretamente ao lado de empresários na organização de números, recomposição de margens e estruturação de capital. Combina o rigor técnico da engenharia com a visão estratégica financeira e tecnologia de IA para transformar a tomada de decisão nas empresas.
               </p>
 
               <a 
@@ -939,7 +988,7 @@ export function Home() {
                 Dúvidas Comuns
               </div>
               <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight text-balance">
-                O que todo dono de e-commerce pergunta
+                O que todo empresário pergunta
               </h3>
             </div>
 

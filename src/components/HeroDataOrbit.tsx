@@ -10,8 +10,8 @@ import {
 
 const inputSources = [
   {
-    id: "ecommerce",
-    label: "E-commerce",
+    id: "vendas",
+    label: "Vendas",
     icon: ShoppingBag,
     iconColor: "text-teal-300",
     dotColor: "#2dd4bf"
@@ -175,14 +175,14 @@ export function HeroDataOrbit() {
           <div className="text-left">
             <div className="flex items-center gap-2">
               <span className="text-xs sm:text-sm font-black uppercase tracking-wider text-white">
-                Mont Finance
+                Mont OS
               </span>
               <span className="px-1.5 py-0.5 rounded bg-[#E8A33D] text-[#071A1E] text-[8px] font-mono font-black uppercase tracking-wider">
-                Assessoria
+                IA + Assessoria
               </span>
             </div>
             <span className="text-[10px] sm:text-[11px] font-mono text-slate-200 block mt-0.5">
-              Time Sênior · Dados Vivos · Decisão
+              Sistema Operacional · Dados Vivos · Decisão
             </span>
           </div>
         </div>
@@ -257,7 +257,7 @@ export function HeroDataOrbit() {
           <div className="flex items-center justify-center gap-2 mt-2.5">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
             <span className="text-[9px] sm:text-[10px] font-mono font-bold uppercase tracking-[0.16em] text-[#F5B85D]">
-              Outputs · Mais Resultados no seu E-commerce
+              Outputs · Mais Resultados na sua Empresa
             </span>
           </div>
         </div>

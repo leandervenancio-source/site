@@ -35,7 +35,7 @@ const pillars = [
     icon: ScanSearch,
     desc: "Identificamos onde estão a margem, o caixa e os riscos da operação, e qual é a causa real de cada um.",
     actions: [
-      "Margem real por canal, produto e marketplace",
+      "Margem real por canal, unidade e produto",
       "Leitura do ciclo financeiro e do capital de giro",
       "Mapeamento de riscos e vazamentos de caixa"
     ],
